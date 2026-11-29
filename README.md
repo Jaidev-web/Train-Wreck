@@ -159,7 +159,6 @@ flutter run -d windows   # or macos / linux
 
 Click the floating bot icon to expand it, then **press and hold the mic button**. When you release, it scans the repo and displays a per-file verdict.
 
-> ⚠️ The repo path is currently hardcoded in `app/lib/main.dart` (`_scanLocalRepo`). Change `repo_folder_path` to the folder you want to scan.
 
 ---
 
