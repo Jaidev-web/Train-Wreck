@@ -191,13 +191,5 @@ python test_integration.py --live   # uses your real API key from .env
 - The AI pass sends file contents (after local email/phone redaction) to the Gemini API. Don't scan repos whose contents must never leave your machine.
 - AI-based detection can miss things. Treat this as a safety net, not a replacement for good secret hygiene.
 
-## Roadmap ideas
 
-- Let users pick the repo folder from the app instead of a hardcoded path
-- Act on the spoken command, not just trigger a scan
-- Support more PII formats (international phone numbers, national IDs)
-- Add a `.gitplumberignore` file
 
-## 📄 License
-
-Add a license of your choice (e.g. MIT) here.
